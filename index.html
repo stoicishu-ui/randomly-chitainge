@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090f">
+  <title>Randomly — Meet Your Community</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <h1>Randomly<span>.</span></h1>
+    <p>Find your people. Start a conversation.</p>
+  </header>
+
+  <main class="container">
+
+    <section id="auth-section" class="panel">
+      <h2>Welcome to Randomly</h2>
+      <p>Create an account or log in.</p>
+
+      <input id="username" type="text"
+        placeholder="Username" maxlength="20">
+
+      <input id="email" type="email"
+        placeholder="Email address">
+
+      <input id="password" type="password"
+        placeholder="Password">
+
+      <button id="signup-btn">Create account</button>
+      <button id="login-btn" class="secondary">Log in</button>
+
+      <p id="auth-status" class="status"></p>
+    </section>
+
+    <section id="chat-section" class="panel hidden">
+      <div class="chat-header">
+        <div>
+          <h2>Community Chat</h2>
+          <p id="welcome-user"></p>
+        </div>
+        <button id="logout-btn" class="secondary">Logout</button>
+      </div>
+
+      <p id="approval-status"></p>
+
+      <div id="messages" class="messages">
+        <p>Welcome to Randomly!</p>
+      </div>
+
+      <form id="message-form">
+        <input id="message-input"
+          type="text"
+          maxlength="1000"
+          placeholder="Write a message..."
+          required>
+        <button type="submit">Send</button>
+      </form>
+
+      <p id="chat-status" class="status"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Randomly © 2026 · Be kind. Stay safe.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
