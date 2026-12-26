@@ -68,9 +68,9 @@ document.getElementById("signup-btn").onclick = async () => {
     email,
     password,
     options: {
-      data: { username }
+  data: { username },
+  emailRedirectTo: "https://stoicishu-ui.github.io/randomly-chitainge/"
     }
-  });
 
   if (error) {
     authStatus.textContent = error.message;
